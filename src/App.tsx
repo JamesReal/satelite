@@ -1,4 +1,5 @@
 import React from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { DrawersAndModals } from './components/DrawersAndModals';
 import { EventLogDrawer } from './components/EventLogDrawer';
 import { LeftRail } from './components/LeftRail';
@@ -60,6 +61,7 @@ export default function App() {
   return (
     <VigilProvider>
       <VigilShell />
+      <Analytics />
     </VigilProvider>
   );
 }

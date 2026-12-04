@@ -1,0 +1,6 @@
+{
+  "name": "Vigil — Fleet Health & Automation Console",
+  "description": "Simulated LEO satellite constellation operations and anomaly automation console with SGP4 orbit propagation, digital-twin residual detection, constraint-checked runbooks, contact scheduling, and manifest scaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
